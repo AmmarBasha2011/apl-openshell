@@ -1,0 +1,20 @@
+{
+  "name": "openshell",
+  "package": "openshell",
+  "version": "1.0.0",
+  "title": "مكتبة openshell — مكتبة openshell للغة APL للغة APL",
+  "description": "مكتبة openshell للغة APL. كلمات عربية للغة APL تلف حزمة openshell.",
+  "entry": "openshell_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "openshell"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "openshell"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-openshell"
+}
