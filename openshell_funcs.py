@@ -87,12 +87,6 @@ OPENSHELL_FUNCS = {
     "وبينشيل_ساندبوكس_يكسيك_نتيجة": "openshell.sandbox.ExecResult",
     "وبينشيل_موتاتيونس_ديليتيون_اوتكوم": "openshell.mutations.DeletionOutcome",
     "وبينشيل_موتاتيونس_ديليتيون_نتيجة": "openshell.mutations.DeletionResult",
-    "وبينشيل_يرورس_جاتيوي_خطأ": "openshell.errors.GatewayError",
-    "وبينشيل_يرورس_جاتيوي_خطأ_ديتيلس": "openshell.errors.GatewayError.details",
-    "وبينشيل_يرورس_جاتيوي_خطأ_كود": "openshell.errors.GatewayError.code",
-    "وبينشيل_يرورس_خطأ_معلومات": "openshell.errors.ErrorInfo",
-    "وبينشيل_يرورس_فروم_جربك_خطأ": "openshell.errors.from_grpc_error",
-    "وبينشيل_يرورس_فيلد_فيولاتيون": "openshell.errors.FieldViolation",
 }
 
 OPENSHELL_CONSTS = {
@@ -106,7 +100,7 @@ OPENSHELL_CONSTS = {
     "وبينشيل_موتاتيونس_ديليتيون_اوتكوم_ونسبيسيفيد": "openshell.mutations.DeletionOutcome.UNSPECIFIED",
 }
 
-IMPORT_MODULES = ['openshell', 'openshell.errors', 'openshell.mutations', 'openshell.providers', 'openshell.sandbox']
+IMPORT_MODULES = ["openshell", "openshell.mutations", "openshell.providers", "openshell.sandbox"]
 IMPORT_CHECK = r"(?<![\w.])(?:openshell)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
