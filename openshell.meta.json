@@ -1,0 +1,37 @@
+{
+ "dropped_for_unresolvable_path": [
+  {
+   "name": "وبينشيل_يرورس_جاتيوي_خطأ",
+   "path": "openshell.errors.GatewayError"
+  },
+  {
+   "name": "وبينشيل_يرورس_جاتيوي_خطأ_ديتيلس",
+   "path": "openshell.errors.GatewayError.details"
+  },
+  {
+   "name": "وبينشيل_يرورس_جاتيوي_خطأ_كود",
+   "path": "openshell.errors.GatewayError.code"
+  },
+  {
+   "name": "وبينشيل_يرورس_خطأ_معلومات",
+   "path": "openshell.errors.ErrorInfo"
+  },
+  {
+   "name": "وبينشيل_يرورس_فروم_جربك_خطأ",
+   "path": "openshell.errors.from_grpc_error"
+  },
+  {
+   "name": "وبينشيل_يرورس_فيلد_فيولاتيون",
+   "path": "openshell.errors.FieldViolation"
+  }
+ ],
+ "words_after": 86,
+ "funcs": 78,
+ "consts": 8,
+ "import_modules": [
+  "openshell",
+  "openshell.mutations",
+  "openshell.providers",
+  "openshell.sandbox"
+ ]
+}
