@@ -24,7 +24,7 @@ pip install openshell
 
 ## الكلمات اللي بتضيفها
 
-**92 عنصراً عربياً** (الدوال: 84، الثوابت: 8).
+**86 عنصراً عربياً** (الدوال: 78، الثوابت: 8).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -106,12 +106,6 @@ pip install openshell
 | `وبينشيل_ساندبوكس_يكسيك_نتيجة` | `openshell.sandbox.ExecResult` | دالة |
 | `وبينشيل_موتاتيونس_ديليتيون_اوتكوم` | `openshell.mutations.DeletionOutcome` | دالة |
 | `وبينشيل_موتاتيونس_ديليتيون_نتيجة` | `openshell.mutations.DeletionResult` | دالة |
-| `وبينشيل_يرورس_جاتيوي_خطأ` | `openshell.errors.GatewayError` | دالة |
-| `وبينشيل_يرورس_جاتيوي_خطأ_ديتيلس` | `openshell.errors.GatewayError.details` | دالة |
-| `وبينشيل_يرورس_جاتيوي_خطأ_كود` | `openshell.errors.GatewayError.code` | دالة |
-| `وبينشيل_يرورس_خطأ_معلومات` | `openshell.errors.ErrorInfo` | دالة |
-| `وبينشيل_يرورس_فروم_جربك_خطأ` | `openshell.errors.from_grpc_error` | دالة |
-| `وبينشيل_يرورس_فيلد_فيولاتيون` | `openshell.errors.FieldViolation` | دالة |
 | `وبينشيل_بروفيديرس_TYPE_تشيكينج` | `openshell.providers.TYPE_CHECKING` | ثابت |
 | `وبينشيل_ساندبوكس_TYPE_تشيكينج` | `openshell.sandbox.TYPE_CHECKING` | ثابت |
 | `وبينشيل_ساندبوكس_سيرفيك_اوثوريزاتيون_نمط_STRIP` | `openshell.sandbox.ServiceAuthorizationMode.STRIP` | ثابت |
